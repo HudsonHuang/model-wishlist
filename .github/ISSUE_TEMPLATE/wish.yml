@@ -1,0 +1,55 @@
+name: Wish
+description: Ask for a capability frontier models do not have yet.
+title: "wish: "
+labels: ["wish"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        One wish per issue. Before you file, search the open issues. If someone already asked for it, add 👍 to theirs instead of opening another.
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What should the model be able to do?
+      description: One sentence, stated as an outcome someone could verify.
+      placeholder: Hold a drum pattern for three minutes without drifting off the grid.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Robotics
+        - Audio
+        - Vision
+        - Language
+        - Memory
+        - Tool use
+        - Agents
+        - Long context
+        - Animals
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: who
+    attributes:
+      label: Who is waiting on it?
+      description: Who needs this, and what do they do today instead.
+    validations:
+      required: true
+  - type: textarea
+    id: test
+    attributes:
+      label: How would you know it works?
+      description: The cheapest test that would show it. If you cannot write one, the wish is not ready.
+    validations:
+      required: true
+  - type: textarea
+    id: note
+    attributes:
+      label: Anything else
+      description: A mechanism you think would work, or a constraint. Optional.
+    validations:
+      required: false

@@ -1,9 +1,7 @@
 # Agents
 
-Read `README.md` for why this repo exists, and `SKILL.md` for how to add a wish. `llms.txt` is a one-screen map of both.
+`WISHLIST.md` is generated from open issues. Do not edit it, and do not open a pull request that changes it.
 
-Three rules for any change here:
-
-- A wish pull request touches `WISHLIST.md` and nothing else.
-- Do not reorder entries or delete someone else's wish. Edit it in place if your version is more specific.
-- Write in English and append to the end of the matching `## Area`.
+- Add a wish by opening an issue with the Wish template, or `gh issue create --label wish`.
+- Support an existing wish with a 👍 reaction on its issue. Search before filing; duplicates get closed.
+- Read `SKILL.md` for the four fields and the commands. `llms.txt` is a one-screen map.

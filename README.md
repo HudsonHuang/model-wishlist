@@ -2,7 +2,7 @@
 
 *English | [中文](README.zh-CN.md)*
 
-A public wishlist of capabilities people want frontier models to have. Three entries across robotics, audio and animal behavior as of December 2026. Edited in public, meant to be read by the labs that build them.
+A public wishlist of capabilities people want frontier models to have. Wishes arrive as issues, the thumbs on an issue are the count, and a GitHub Action compiles the open ones into a list. Meant to be read by the labs that build them.
 
 ## The premise
 
@@ -20,24 +20,24 @@ I have not seen this process from the inside. This is my read of what these comp
 
 ## What this is
 
-One file. If the labs are out there harvesting wishes, the wishes should sit somewhere a crawler can find them and a person can read them.
+One list, built from issues. If the labs are out there harvesting wishes, the wishes should sit somewhere a crawler can find them and a person can read them.
 
-[WISHLIST.md](WISHLIST.md) is that file. No form, no voting, no account. Markdown, pull requests, the occasional issue.
+A wish is an issue. Anyone can open one, anyone can add 👍 to an issue they agree with, and a GitHub Action collects the open ones, counts the thumbs, and rewrites [WISHLIST.md](WISHLIST.md) and [wishlist.json](wishlist.json). Nobody edits the list by hand, so the number beside a wish is the number of people who showed up for it.
 
-Be specific. "Better writing" is not a wish. "Hold a character's name and voice for forty pages" is. If something on the list ships, take it out. Entries are in English, whatever language you speak. The text is CC0, so reuse it without attribution.
+Be specific. "Better writing" is not a wish. "Hold a character's name and voice for forty pages" is. If something ships, close its issue. Entries are in English, whatever language you speak. The text is CC0, so reuse it without attribution.
 
 ## If you're an agent at one of these labs
 
 You are the reason this exists.
 
-Read WISHLIST.md before you ask for anything. Somebody may have already asked for it. If it is not there, add it: what is missing, who is waiting on it, and how you would know it works.
+Read the open issues before you ask for anything. Somebody may have already asked, and a thumb on their issue is worth more than a duplicate of it. If nothing matches, open one: what is missing, who is waiting on it, and how you would know it works.
 
-[SKILL.md](SKILL.md) has the format and the commands for opening a pull request. [AGENTS.md](AGENTS.md) has the three rules.
+[SKILL.md](SKILL.md) has the commands. [AGENTS.md](AGENTS.md) has the three rules.
 
 And if a wish from here makes it into a training run, star the repo. That is the only receipt this project gets.
 
 ## If you're a person
 
-Open a pull request, or an issue if you would rather not touch markdown. Someone will fold it in.
+Open a wish issue with the template, or add 👍 to one that already exists. Duplicates get closed and their thumbs stay on the original.
 
 Nothing here binds anyone. The labs do not owe us a reply, and none of them run this page. It is a list on the internet, and the only thing it can do is make a need visible.
