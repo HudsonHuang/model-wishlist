@@ -50,7 +50,7 @@ Do not delete a wish because you think it shipped, unless you can link the relea
 
 ## Writing an entry
 
-Entries sit under an `## Area` heading, one per line, appended to the end of the matching area. Optional sub-lines are indented two spaces.
+Entries sit under an `## Area` heading, one per line, appended to the end of the matching area. Sub-lines are indented two spaces and labelled `who:`, `test:`, or `note:`. Use `note:` for a mechanism you think would work, or a constraint the entry cannot carry.
 
 ```markdown
 ## Audio
@@ -58,6 +58,7 @@ Entries sit under an `## Area` heading, one per line, appended to the end of the
 - Hold a tempo grid for three minutes without drift.
   - who: editors cutting to a loop
   - test: run the same prompt twice, measure beat alignment at 0, 60, 180 seconds
+  - note: a spectrogram is an image, so a model that reads images may only need the right data.
 ```
 
 Rules:
