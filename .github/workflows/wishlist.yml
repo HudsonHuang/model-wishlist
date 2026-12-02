@@ -25,19 +25,30 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Rebuild from issues
+      - name: Rebuild and commit
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 scripts/build_wishlist.py
-
-      - name: Commit if changed
         run: |
-          if git diff --quiet -- WISHLIST.md wishlist.json; then
-            echo "no change"
-            exit 0
-          fi
+          set -e
           git config user.name "wishlist-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add WISHLIST.md wishlist.json
-          git commit -m "wishlist: rebuild from issues"
-          git push
+          # Two events fire on one new issue (opened, labeled), so runs can race.
+          # Rebuild from the latest commit and retry the push before giving up.
+          for attempt in 1 2 3; do
+            python3 scripts/build_wishlist.py
+            if git diff --quiet -- WISHLIST.md wishlist.json; then
+              echo "no change"
+              exit 0
+            fi
+            git add WISHLIST.md wishlist.json
+            git commit -m "wishlist: rebuild from issues"
+            if git push; then
+              echo "pushed on attempt $attempt"
+              exit 0
+            fi
+            echo "push rejected, rebuilding on the latest commit"
+            git fetch origin main
+            git reset --hard origin/main
+          done
+          echo "could not push after 3 attempts" >&2
+          exit 1
