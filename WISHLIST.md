@@ -1,6 +1,6 @@
 # Model Wishlist
 
-Built from 2 open issues labelled `wish`, with 0 thumbs up between them. To add a wish, open an issue. To support one, add 👍 to its issue. Entries are in English.
+Built from 3 open issues labelled `wish`, with 0 thumbs up between them. To add a wish, open an issue. To support one, add 👍 to its issue. Entries are in English.
 
 ## Robotics
 
@@ -15,3 +15,10 @@ Built from 2 open issues labelled `wish`, with 0 thumbs up between them. To add 
   - who: Editors cutting to music, producers checking a mix, robots taking spoken orders.
   - test: Mixed multi-track clips with questions about source, position and timestamp. Score against a human annotator, and against the same model's vision accuracy on the same content drawn as a spectrogram.
   - note: A mel spectrogram is an image. If vision is this good, hearing may be a data and interface problem rather than a new architecture. Stack tracks as channels and the model can isolate one voice or zoom into two seconds.
+
+## Animals
+
+- Say what my pet wants from ten seconds of camera and mic, in plain words, and point at the behavior that gave it away. ([#3](https://github.com/HudsonHuang/model-wishlist/issues/3) · 👍 0)
+  - who: Pet owners, shelter staff, vets handed a one-line description by an owner.
+  - test: Clips with behaviorist labels. Score the named state against the labels, and check that the cited evidence is visibly in the clip. Include animals in pain, because that is the case that matters.
+  - note: Vision, sound, the owner's history and the room around the animal all carry signal. Behavioral research already has ethograms; the gap is mapping them onto what owners actually ask.

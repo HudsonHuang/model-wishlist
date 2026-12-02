@@ -1,6 +1,6 @@
 {
   "repository": "https://github.com/HudsonHuang/model-wishlist",
-  "count": 2,
+  "count": 3,
   "wishes": [
     {
       "id": "issue-1",
@@ -23,6 +23,17 @@
       "support": 0,
       "url": "https://github.com/HudsonHuang/model-wishlist/issues/2",
       "created_at": "2026-12-02T06:15:18Z"
+    },
+    {
+      "id": "issue-3",
+      "area": "Animals",
+      "outcome": "Say what my pet wants from ten seconds of camera and mic, in plain words, and point at the behavior that gave it away.",
+      "who": "Pet owners, shelter staff, vets handed a one-line description by an owner.",
+      "test": "Clips with behaviorist labels. Score the named state against the labels, and check that the cited evidence is visibly in the clip. Include animals in pain, because that is the case that matters.",
+      "note": "Vision, sound, the owner's history and the room around the animal all carry signal. Behavioral research already has ethograms; the gap is mapping them onto what owners actually ask.",
+      "support": 0,
+      "url": "https://github.com/HudsonHuang/model-wishlist/issues/3",
+      "created_at": "2026-12-02T06:15:21Z"
     }
   ]
 }
