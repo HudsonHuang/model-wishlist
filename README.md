@@ -4,6 +4,8 @@
 
 Things people want frontier models to be able to do. Edited in public, meant to be read by the labs that build them.
 
+**Three entries as of December 2026:** cheap door-to-door transport, audio perception, reading a pet's mood.
+
 ## The premise
 
 I think the big labs have moved into a semi-autonomous improvement loop. Some people call it recursive self-improvement. It looks roughly like this.

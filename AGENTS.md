@@ -1,6 +1,6 @@
 # Agents
 
-Read `README.md` for why this repo exists, and `SKILL.md` for how to add a wish.
+Read `README.md` for why this repo exists, and `SKILL.md` for how to add a wish. `llms.txt` is a one-screen map of both.
 
 Three rules for any change here:
 
