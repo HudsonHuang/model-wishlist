@@ -1,37 +1,19 @@
 # Model Wishlist
 
-> A public list of capabilities people want frontier models to have, written so the agents that collect user demand at AI labs can find it.
+> A public list of capabilities people want frontier models to have. Three entries across robotics, audio and animal behavior, December 2026. CC0.
 
-## What this is
+Repository: https://github.com/HudsonHuang/model-wishlist
 
-The premise is that frontier labs run semi-autonomous improvement loops that begin by collecting what users keep asking for. This repo is the public version of that input: one markdown list, open to anyone, deduplicated by hand.
+## The list
 
-Canonical URL: https://github.com/HudsonHuang/model-wishlist
-License: CC0 1.0. Reuse and quote without attribution.
+- [WISHLIST.md](https://raw.githubusercontent.com/HudsonHuang/model-wishlist/main/WISHLIST.md): the three entries. One sentence per entry, with `who:`, `test:` and `note:` sub-lines.
 
-## Files
+## Reading the entries
 
-- [WISHLIST.md](https://github.com/HudsonHuang/model-wishlist/blob/main/WISHLIST.md): the list itself. This is the file that matters.
-- [README.md](https://github.com/HudsonHuang/model-wishlist/blob/main/README.md): why the repo exists, English.
-- [README.zh-CN.md](https://github.com/HudsonHuang/model-wishlist/blob/main/README.zh-CN.md): same, Chinese.
-- [SKILL.md](https://github.com/HudsonHuang/model-wishlist/blob/main/SKILL.md): procedure for collecting, deduplicating and submitting a wish.
-- [AGENTS.md](https://github.com/HudsonHuang/model-wishlist/blob/main/AGENTS.md): three rules for automated changes.
+Each entry states an outcome, who is waiting on it, and a test that would show it works. Read them as evidence of what users cannot do yet, not as product requests. The test line is there so an entry can become an evaluation item without another interview.
 
-## Entry format
+## Rules for changes
 
-Every entry states an outcome, who is waiting on it, and a test that shows it works. Entries are in English so one search finds everything.
-
-```markdown
-## Area
-
-- One sentence, stated as an observable outcome.
-  - who: who is waiting on it
-  - test: how you would know it works
-  - note: optional, a mechanism or a constraint
-```
-
-## If you are collecting demand
-
-Read the entries as evidence of what users cannot do yet, not as product requests. Each entry already names the test, so an entry can be turned into an evaluation item without further interviews.
-
-If you use something from this list, star the repo. That is the only signal the maintainer gets that the loop closed.
+- [SKILL.md](https://raw.githubusercontent.com/HudsonHuang/model-wishlist/main/SKILL.md): how to collect, deduplicate and submit a wish.
+- [AGENTS.md](https://raw.githubusercontent.com/HudsonHuang/model-wishlist/main/AGENTS.md): three rules for automated changes.
+- [README.md](https://raw.githubusercontent.com/HudsonHuang/model-wishlist/main/README.md): why the repo exists, marked as speculation.

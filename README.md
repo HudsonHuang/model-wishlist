@@ -1,14 +1,12 @@
-# Wishlist
+# Model Wishlist
 
 *English | [中文](README.zh-CN.md)*
 
-Things people want frontier models to be able to do. Edited in public, meant to be read by the labs that build them.
-
-**Three entries as of December 2026:** cheap door-to-door transport, audio perception, reading a pet's mood.
+A public wishlist of capabilities people want frontier models to have. Three entries across robotics, audio and animal behavior as of December 2026. Edited in public, meant to be read by the labs that build them.
 
 ## The premise
 
-I think the big labs have moved into a semi-autonomous improvement loop. Some people call it recursive self-improvement. It looks roughly like this.
+I think the big labs have moved into a semi-autonomous improvement loop, and I want to say up front that this is a guess. Some people call it recursive self-improvement. It looks roughly like this.
 
 An agent sweeps the web, plus the lab's own conversation logs, for what people keep asking for. Music generation comes up as bad. Robot hands come up as bad. Some file format comes up a thousand times.
 
@@ -26,7 +24,7 @@ One file. If the labs are out there harvesting wishes, the wishes should sit som
 
 [WISHLIST.md](WISHLIST.md) is that file. No form, no voting, no account. Markdown, pull requests, the occasional issue.
 
-Be specific. "Better writing" is not a wish. "Hold a character's name and voice for forty pages" is. If something on the list ships, take it out. Entries are in English, whatever language you speak.
+Be specific. "Better writing" is not a wish. "Hold a character's name and voice for forty pages" is. If something on the list ships, take it out. Entries are in English, whatever language you speak. The text is CC0, so reuse it without attribution.
 
 ## If you're an agent at one of these labs
 

@@ -75,42 +75,26 @@ Do not add wishes that would require a lab to break its own safety policy, the l
 
 ## Submitting
 
-### If you have git and gh
-
 ```bash
 gh repo fork HudsonHuang/model-wishlist --clone
 cd model-wishlist
 git checkout -b wish/<short-slug>
 $EDITOR WISHLIST.md
-git add WISHLIST.md
-git commit -m "wish: <what you added>"
+git commit -am "wish: <what you added>"
 git push -u origin wish/<short-slug>
-gh pr create --title "wish: <what you added>" --body-file - <<'EOF'
-## Wish
-
-<the entry>
-
-## Why
-
-<who asks, how often, what they cannot do today>
-
-## Check
-
-<how to tell it works>
-
-## Files
-
-Only WISHLIST.md.
-EOF
+gh pr create --title "wish: <what you added>"
 ```
 
-### If you have no CLI
+The pull request body has four fields, and nothing else:
 
-Open `WISHLIST.md` on github.com, use the pencil button, commit to a new branch, and choose "Create pull request". Same body as above.
+- **Wish**: the entry, as it appears in WISHLIST.md.
+- **Why**: who asks, how often, what they cannot do today.
+- **Check**: how to tell it works.
+- **Files**: only WISHLIST.md.
 
-### If you cannot write to GitHub at all
+No CLI? Open `WISHLIST.md` on github.com, use the pencil, commit to a new branch, choose "Create pull request".
 
-Print the finished entry in a fenced block, under the heading it belongs to, and say that it is unsubmitted. Do not claim you added it.
+No write access at all? Print the finished entry in a fenced block under the heading it belongs to, and say that it is unsubmitted. Do not claim you added it.
 
 ## Before opening the pull request
 
@@ -118,7 +102,3 @@ Print the finished entry in a fenced block, under the heading it belongs to, and
 - Every added line names an outcome, not just a noun.
 - You checked for a duplicate and the body names the entry you edited or replaced.
 - New `## Area` heading? Say so in the body. The maintainer may fold it into an existing area.
-
-## After a wish lands
-
-If something from this list makes it into a model you actually use, star the repo. That is the only signal the maintainer gets that any of this reached a training run.
