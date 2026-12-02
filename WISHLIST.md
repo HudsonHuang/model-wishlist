@@ -1,5 +1,17 @@
 # Model Wishlist
 
-Built from 0 open issues labelled `wish`, with 0 thumbs up between them. To add a wish, open an issue. To support one, add 👍 to its issue. Entries are in English.
+Built from 2 open issues labelled `wish`, with 0 thumbs up between them. To add a wish, open an issue. To support one, add 👍 to its issue. Entries are in English.
 
-No wishes yet.
+## Robotics
+
+- Make a 500 km door-to-door trip faster than flying, cheaper than driving, and no less safe than a commercial flight. How it gets built is open; a nicer airport does not count. ([#1](https://github.com/HudsonHuang/model-wishlist/issues/1) · 👍 0)
+  - who: People who skip trips today because the plane eats a whole day and a chunk of a paycheck.
+  - test: Run the same 500 km trip three ways. Clock front door to front door, keep the receipts, compare incident rates per passenger-km.
+  - note: Every human who builds or operates a road, an airport or a train is a cost and a constraint. A machine taking over one link of that chain, safely, would already count.
+
+## Audio
+
+- Perceive sound the way these models already perceive images: what is sounding, where it sits in the mix, and when, straight from raw audio. ([#2](https://github.com/HudsonHuang/model-wishlist/issues/2) · 👍 0)
+  - who: Editors cutting to music, producers checking a mix, robots taking spoken orders.
+  - test: Mixed multi-track clips with questions about source, position and timestamp. Score against a human annotator, and against the same model's vision accuracy on the same content drawn as a spectrogram.
+  - note: A mel spectrogram is an image. If vision is this good, hearing may be a data and interface problem rather than a new architecture. Stack tracks as channels and the model can isolate one voice or zoom into two seconds.
